@@ -1,0 +1,48 @@
+{
+  "placement_basics": [
+    {
+      "question": "What is campus placement?",
+      "answer": "Campus placement is a recruitment process where companies visit colleges to hire students before graduation."
+    },
+    {
+      "question": "What is a placement drive?",
+      "answer": "A placement drive is a recruitment event conducted by a company to select eligible students."
+    },
+    {
+      "question": "How can I prepare for placements?",
+      "answer": "Prepare aptitude, logical reasoning, programming, technical subjects and communication skills."
+    }
+  ],
+  "eligibility": [
+    {
+      "question": "What is placement eligibility?",
+      "answer": "Placement eligibility depends on company requirements such as CGPA, academic percentage and active backlogs."
+    },
+    {
+      "question": "What is an active backlog?",
+      "answer": "An active backlog is a subject that a student has not yet cleared."
+    }
+  ],
+  "interview": [
+    {
+      "question": "How should I prepare for a technical interview?",
+      "answer": "Study programming fundamentals, data structures, algorithms, DBMS, operating systems and computer networks."
+    },
+    {
+      "question": "What is an HR interview?",
+      "answer": "An HR interview evaluates communication, confidence, attitude, teamwork and suitability for an organization."
+    }
+  ],
+  "resume": [
+    {
+      "question": "What should a fresher resume contain?",
+      "answer": "A fresher resume should include contact details, education, technical skills, projects and certifications."
+    }
+  ],
+  "career": [
+    {
+      "question": "How can I improve my communication skills?",
+      "answer": "Practice speaking daily, participate in group discussions, read regularly and conduct mock interviews."
+    }
+  ]
+}
